@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "785886982019",
+    "project_id": "simply-print-logistics",
+    "storage_bucket": "simply-print-logistics.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785886982019:android:6d4c1c1f7f59eaa89950b6",
+        "android_client_info": {
+          "package_name": "com.example.simply_print"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBu1wa9tKGis-T8W0KE8S3MRUtDCEl3k08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
